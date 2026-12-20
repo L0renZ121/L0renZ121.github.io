@@ -29,6 +29,7 @@ const certifications = [
   ["https://images.credly.com/size/680x680/images/02e15286-d87a-45aa-9ba7-8d38307ca368/image.png", "Make Foundation", "https://www.credly.com/badges/3f70d846-b26b-4cf8-b0fd-472fda8d298b/public_url", "Make"],
   ["https://images.credly.com/size/680x680/images/484b609b-5bc3-4323-b342-d925e4aac7a0/blob", "AI Automation Explorer", "https://www.credly.com/badges/d1422490-fb78-4886-91b0-4bd00136c2f5/public_url", "Make"],
   ["https://images.credly.com/size/220x220/images/43a83113-de6e-4d4f-b2e9-d9b9f6cd17d6/image.png", "Adobe Lightning Learning | Infographics with Adobe Express", "https://www.credly.com/badges/096243ef-f3ed-4340-8b85-bef8d9bafea0/public_url", "Adobe Education"],
+  ["https://images.credly.com/size/220x220/images/727c2754-d727-4e27-a1aa-3de2425ce239/blob", "AWS Academy Graduate - Machine Learning Foundations", "https://www.credly.com/badges/b5c0597d-1e78-4869-a3c4-ebfedd076cb4/public_url", "Amazon Web Services Training and Certification"],
 ];
 
 const commands = [
