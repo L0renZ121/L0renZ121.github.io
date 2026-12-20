@@ -25,9 +25,10 @@ const timeline = [
 ];
 
 const certifications = [
-  ["https://images.credly.com/size/680x680/images/dba526ad-3a2f-49af-becf-65d5a66a75ae/image.png", "Make Basics", "https://www.credly.com/badges/74d436dd-fb57-45f5-b09f-d9f76a7dd940/public_url"],
-  ["https://images.credly.com/size/680x680/images/02e15286-d87a-45aa-9ba7-8d38307ca368/image.png", "Make Foundation", "https://www.credly.com/badges/3f70d846-b26b-4cf8-b0fd-472fda8d298b/public_url"],
-  ["https://images.credly.com/size/680x680/images/484b609b-5bc3-4323-b342-d925e4aac7a0/blob", "AI Automation Explorer", "https://www.credly.com/badges/d1422490-fb78-4886-91b0-4bd00136c2f5/public_url"],
+  ["https://images.credly.com/size/680x680/images/dba526ad-3a2f-49af-becf-65d5a66a75ae/image.png", "Make Basics", "https://www.credly.com/badges/74d436dd-fb57-45f5-b09f-d9f76a7dd940/public_url", "Make"],
+  ["https://images.credly.com/size/680x680/images/02e15286-d87a-45aa-9ba7-8d38307ca368/image.png", "Make Foundation", "https://www.credly.com/badges/3f70d846-b26b-4cf8-b0fd-472fda8d298b/public_url", "Make"],
+  ["https://images.credly.com/size/680x680/images/484b609b-5bc3-4323-b342-d925e4aac7a0/blob", "AI Automation Explorer", "https://www.credly.com/badges/d1422490-fb78-4886-91b0-4bd00136c2f5/public_url", "Make"],
+  ["https://images.credly.com/size/220x220/images/43a83113-de6e-4d4f-b2e9-d9b9f6cd17d6/image.png", "Adobe Lightning Learning | Infographics with Adobe Express", "https://www.credly.com/badges/096243ef-f3ed-4340-8b85-bef8d9bafea0/public_url", "Adobe Education"],
 ];
 
 const commands = [
@@ -198,7 +199,7 @@ function Experience() {
 }
 
 function Certifications() {
-  return <section className="wrap" id="certifications"><div className="section-heading reveal"><h2>Proof of the learning loop.</h2><p>Verified achievements from hands-on learning and automation work.</p></div><div className="badges">{certifications.map(([image, title, url]) => <article className="badge reveal" key={title}><img src={image} alt={`${title} Credly badge`} /><h3>{title}</h3><p>Credly Achievement · Issued by Make</p><a className="button secondary" href={url} target="_blank" rel="noreferrer">View badge ↗</a></article>)}</div></section>;
+  return <section className="wrap" id="certifications"><div className="section-heading reveal"><h2>Proof of the learning loop.</h2><p>Verified achievements from hands-on learning and automation work.</p></div><div className="badges">{certifications.map(([image, title, url, issuer]) => <article className="badge reveal" key={title}><img src={image} alt={`${title} Credly badge`} /><h3>{title}</h3><p>Credly Achievement · Issued by {issuer}</p><a className="button secondary" href={url} target="_blank" rel="noreferrer">View badge ↗</a></article>)}</div></section>;
 }
 
 function Contact({ onToast }) {
