@@ -103,7 +103,7 @@
 .art-caption { position: absolute; bottom: 4px; left: 4px; right: 0; display: flex; justify-content: space-between; color: var(--muted); font-size: 9px; }
 .ticker { overflow: hidden; border-block: 1px solid var(--line); padding-block: 17px; }
 .ticker-track { display: flex; width: max-content; align-items: center; animation: ticker-scroll 32s linear infinite; will-change: transform; }
-.ticker-group { display: flex; flex: 0 0 auto; align-items: center; gap: 40px; padding-right: 40px; color: var(--muted); font: 9px var(--mono); letter-spacing: .12em; white-space: nowrap; }
+.ticker-group { display: flex; flex: 0 0 auto; min-width: 100vw; justify-content: space-around; align-items: center; gap: 40px; padding-right: 40px; color: var(--muted); font: 9px var(--mono); letter-spacing: .12em; white-space: nowrap; }
 .ticker-group i { color: var(--accent); font-size: 14px; font-style: normal; }
 @keyframes ticker-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } .ticker-group[aria-hidden='true'] { display: none; } }
