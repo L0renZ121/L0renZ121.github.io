@@ -2,7 +2,7 @@
 
 ## Direction
 
-The portfolio is an editorial signal lab: a calm, structured alternative to the previous neon/glass dashboard. Its content should make frontend craft legible first—visual systems, responsive UI, interaction design, accessibility, and shipped interfaces—with AI, full-stack, and security as supporting depth.
+The portfolio is an editorial signal lab: a calm, structured alternative to the previous neon/glass dashboard. Its content should foreground cybersecurity learning, ethical security testing, application and network security, and security-focused projects. Frontend and full-stack work provide supporting context rather than the primary identity.
 
 ## Three-color system
 
