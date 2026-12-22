@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-geist), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --color-background: #141513;
+  --color-foreground: #f2f0ea;
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #141513;
+  --paper: #f2f0ea;
+  --muted: #a6a49d;
+  --accent: #c8ad7c;
+  --coral: #c8ad7c;
+  --line: color-mix(in srgb, var(--paper) 16%, transparent);
+  --surface: color-mix(in srgb, var(--paper) 5%, var(--ink));
+  --surface-raised: color-mix(in srgb, var(--paper) 9%, var(--ink));
+  --font-display: var(--font-geist), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; background: var(--ink); }
+body { margin: 0; min-width: 320px; background: var(--ink); color: var(--paper); font-family: var(--font-geist), Arial, sans-serif; font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; font: inherit; }
+::selection { color: var(--ink); background: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
