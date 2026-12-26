@@ -7,6 +7,7 @@ aboutLead: I’m a frontend engineer and designer focused on visual clarity, res
 aboutDetail: I turn early ideas into working experiences with practical frontend craft and thoughtful interactions—paying attention to how each screen reads, responds, and feels.
 availability: Open to thoughtful collaborations
 email: contact@abhi88.com.np
+gmail: khatiwadaabhi123@gmail.com
 website: https://abhi88.com.np
 github: https://github.com/AA-maker-dev
 linkedin: https://www.linkedin.com/in/abhi-khatiwada-54a538457/

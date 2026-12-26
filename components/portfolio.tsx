@@ -12,6 +12,7 @@ type Profile = {
   location: string
   intro: string
   email: string
+  gmail?: string
   website: string
   github: string
   linkedin: string
@@ -252,10 +253,10 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
           </section>
 
           <section id="contact" className="contact-section" data-reveal>
-            <div className="section-wrap contact-inner"><div><div className="eyebrow"><span className="status-dot" /> {profile.availability}</div><h2>Have a good idea?<br /><span>Let&apos;s make it clear.</span></h2></div><a className="contact-cta" href={`mailto:${profile.email}`}><span>Start a conversation</span><Arrow diagonal /></a></div>
+            <div className="section-wrap contact-inner"><div><div className="eyebrow"><span className="status-dot" /> {profile.availability}</div><h2>Have a good idea?<br /><span>Let&apos;s make it clear.</span></h2></div><a className="contact-cta" href={`mailto:${profile.gmail ?? profile.email}`}><span>Start a conversation</span><Arrow diagonal /></a></div>
           </section>
         </main>
-        <footer className="site-footer section-wrap"><a className="footer-name" href="#top">Abhi Khatiwada<span>.</span></a><div className="footer-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow diagonal /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow diagonal /></a><a href={profile.youtube} target="_blank" rel="noreferrer">YouTube <Arrow diagonal /></a><a href={`mailto:${profile.email}`}>Email <Arrow diagonal /></a></div><span className="copyright">© {new Date().getFullYear()}</span></footer>
+        <footer className="site-footer section-wrap"><a className="footer-name" href="#top">Abhi Khatiwada<span>.</span></a><div className="footer-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow diagonal /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow diagonal /></a><a href={profile.youtube} target="_blank" rel="noreferrer">YouTube <Arrow diagonal /></a><a href={`mailto:${profile.email}`}>Email <Arrow diagonal /></a>{profile.gmail && <a href={`mailto:${profile.gmail}`}>Gmail <Arrow diagonal /></a>}</div><span className="copyright">© {new Date().getFullYear()}</span></footer>
       </div>
     </div>
   )
