@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import './festive.css'
 
-/** Holiday layer: runs 1 Dec to 6 Jan (visitor's clock), then switches itself off. */
+/** Holiday layer: runs 1 Dec to 6 Jan (visitor's clock) with snowfall only. */
 export function useFestiveEffects() {
   useEffect(() => {
     const now = new Date()
@@ -9,27 +9,16 @@ export function useFestiveEffects() {
     const day = now.getDate()
     if (!(month === 11 || (month === 0 && day <= 6))) return
     const shell = document.querySelector<HTMLElement>('.site-shell')
-    const header = shell?.querySelector<HTMLElement>('.site-header')
-    if (!shell || !header) return
+    if (!shell) return
 
-    const lights = document.createElement('div')
-    lights.className = 'festive-lights'
-    lights.setAttribute('aria-hidden', 'true')
-    lights.innerHTML = '<i></i>'.repeat(32)
-    header.appendChild(lights)
-
-    const greeting = document.createElement('div')
-    greeting.className = 'festive-greeting'
-    greeting.textContent = month === 11 && day <= 26 ? '✦ Merry Christmas' : '✦ Happy New Year 2027'
-    shell.appendChild(greeting)
-
-    const cleanupDom = () => { lights.remove(); greeting.remove() }
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return cleanupDom
+    const cleanupDom = () => shell.querySelector<HTMLElement>('.festive-canvas')?.remove()
 
     const canvas = document.createElement('canvas')
     canvas.className = 'festive-canvas'
     canvas.setAttribute('aria-hidden', 'true')
     shell.appendChild(canvas)
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return cleanupDom
+
     const ctx = canvas.getContext('2d')
     if (!ctx) return () => { canvas.remove(); cleanupDom() }
 
