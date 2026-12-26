@@ -155,8 +155,8 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
               <span className="loading-identity">ABHI KHATIWADA<br />FRONTEND ENGINEER &amp; DESIGNER</span>
             </div>
             <div className="loading-copy">
-              <p>MADE WITH INTENTION</p>
-              <h2>A little clarity<br />before we begin.</h2>
+              <p>Portfolio</p>
+              <h2>Abhi<br />Khatiwada</h2>
             </div>
             <div className="loading-progress" aria-hidden="true"><span /></div>
             <div className="loading-caption"><span>Preparing the portfolio</span><span>—</span></div>
@@ -194,7 +194,7 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
                 <a className="button button-primary" href="#projects">Explore projects <Arrow /></a>
                 <a className="button button-quiet" href={profile.resume} download>Download CV <Arrow diagonal /></a>
               </div>
-              <div className="hero-note"><span>Based in {profile.location}</span><span className="note-line" /><span>Working across the web</span></div>
+              <div className="hero-note"><span>{profile.email}</span><span className="note-line" /><span>{profile.role}</span></div>
             </div>
             <div className="hero-art" aria-label="A preview of a thoughtfully composed responsive interface" role="img">
               <div className="art-grid" />
@@ -255,7 +255,7 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
             <div className="section-wrap contact-inner"><div><div className="eyebrow"><span className="status-dot" /> {profile.availability}</div><h2>Have a good idea?<br /><span>Let&apos;s make it clear.</span></h2></div><a className="contact-cta" href={`mailto:${profile.email}`}><span>Start a conversation</span><Arrow diagonal /></a></div>
           </section>
         </main>
-        <footer className="site-footer section-wrap"><a className="footer-name" href="#top">Abhi Khatiwada<span>.</span></a><div className="footer-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow diagonal /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow diagonal /></a><a href={profile.youtube} target="_blank" rel="noreferrer">YouTube <Arrow diagonal /></a><a href={`mailto:${profile.email}`}>Email <Arrow diagonal /></a></div><span className="copyright">© {new Date().getFullYear()} · Made with care in Nepal</span></footer>
+        <footer className="site-footer section-wrap"><a className="footer-name" href="#top">Abhi Khatiwada<span>.</span></a><div className="footer-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Arrow diagonal /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Arrow diagonal /></a><a href={profile.youtube} target="_blank" rel="noreferrer">YouTube <Arrow diagonal /></a><a href={`mailto:${profile.email}`}>Email <Arrow diagonal /></a></div><span className="copyright">© {new Date().getFullYear()}</span></footer>
       </div>
     </div>
   )
