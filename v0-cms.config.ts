@@ -16,6 +16,7 @@ export default defineConfig({
         aboutDetail: z.string(),
         availability: z.string(),
         email: z.string().email(),
+        gmail: z.string().email().optional(),
         website: z.string().url(),
         github: z.string().url(),
         linkedin: z.string().url(),
@@ -55,6 +56,7 @@ export default defineConfig({
       schema: z.object({
         title: z.string(),
         order: z.number(),
+        url: z.string().url().optional(),
       }),
     }),
   },

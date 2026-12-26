@@ -36,7 +36,7 @@ type Project = {
 }
 
 type Experience = { title: string; period: string }
-type Certification = { title: string }
+type Certification = { title: string; url?: string }
 type PortfolioProps = {
   profile: Profile
   projects: Project[]
@@ -249,7 +249,7 @@ function Portfolio({ profile, projects, experience, certifications }: PortfolioP
 
           <section className="section-wrap content-section certifications-section" aria-labelledby="certifications-heading" data-reveal>
             <SectionHeading index="05" label="Learning & credentials" title="Curiosity, made practical." id="certifications-heading" />
-            <ul className="credential-list">{certifications.map((item, index) => <li key={item.title}><span className="credential-index">0{index + 1}</span><span>{item.title}</span><span className="credential-mark" aria-hidden="true">↗</span></li>)}</ul>
+            <ul className="credential-list">{certifications.map((item, index) => <li key={item.title}><span className="credential-index">0{index + 1}</span>{item.url ? <a className="credential-link" href={item.url}><span>{item.title}</span><span className="credential-mark" aria-hidden="true">↗</span></a> : <span>{item.title}</span>}</li>)}</ul>
           </section>
 
           <section id="contact" className="contact-section" data-reveal>
